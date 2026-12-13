@@ -196,6 +196,9 @@ Feature requests and feedback are welcome. This repository does not accept sourc
 
 Use of the application is governed by the [LICENSE](LICENSE) and applicable license terms supplied with the software. Public access to this repository does not grant access to the application source code or permission to redistribute the software.
 
+> [!CAUTION]
+> **Use at your own risk.** You are responsible for your configuration changes, their consequences and the secure operation of your router. Only make changes you fully understand. Keep an untouched backup and verify settings before applying or restoring them. Incorrect settings may cause loss of connectivity, data loss or security vulnerabilities. Malte Speck assumes no liability to the extent permitted by applicable law. Mandatory statutory rights and liability remain unaffected.
+
 ## Disclaimer
 
 BlackIce Router Viewer & Editor is an independent third-party application. It is not affiliated with, endorsed by or an official product of the FRITZ!Box manufacturer. FRITZ!Box, FRITZ!OS and other third-party names and marks belong to their respective owners.
