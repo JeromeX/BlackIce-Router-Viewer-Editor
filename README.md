@@ -55,7 +55,7 @@ Designed for private router owners and technically interested home users, the ap
 | 🔌 **Direct router connection** | Connect to an authorized FRITZ!Box and retrieve supported router and configuration information. |
 | 📄 **PDF reports** | Generate structured configuration reports for documentation and review. |
 | 👁️ **Sensitive-value visibility** | Show or hide supported confidential values in the application interface. |
-| 🔑 **License manager** | Generate license requests, load license files and activate an issued license. |
+| 🔑 **License manager** | Request a free lifetime license for private use, verify your email address and activate the signed license locally. |
 | 🌍 **Bilingual interface** | Choose English or German. |
 
 | 🔄 **Router restart** | Restart an authorized connected router after confirmation. |
@@ -73,7 +73,9 @@ Feature availability depends on the router model, FRITZ!OS version, backup forma
 - Saving a new backup recalculates its checksum and leaves the original unchanged. Secrets are hidden in the change log.
 - TR-064/application access must be enabled for live access. Live data is read-only; reconnect to refresh it. Verify the SHA-256 fingerprint independently when using a self-signed certificate. The WAN IP is reported by the router.
 - Router restart requires confirmation; Internet and telephone services may temporarily become unavailable.
-- License requests generate a local request file and email draft; the user decides whether to send it. Signature, product, expiration and hardware binding are checked locally on activation.
+- New license requests are lifetime only and require a full first and last name, an eligible personal email address and confirmation of exclusively private, non-commercial use. Email verification and a manual eligibility review precede license issuance. Existing signed licenses retain their original validity period.
+- License requests generate a local `.brvreq` file and email draft with a SHA-256 attachment hash. Signature, product, validity and hardware binding are checked locally on activation; there is no online activation.
+- The license request form and customer email instructions are available in English and German.
 
 ## Operating modes
 
@@ -96,12 +98,13 @@ No source code, SDK or development tools are required for end users.
 1. Start BlackIce Router Viewer & Editor.
 2. Select your preferred language.
 3. Open the license manager.
-4. To request a license, enter the required information and choose an offered license duration.
-5. Generate the license request and follow the instructions provided by the publisher.
-6. Once you receive your license file, open it in the license manager and select **Activate License**.
-7. Review the license status and validity period.
+4. Enter your full first and last name and an eligible personal email address. Confirm exclusively private, non-commercial use. New licenses are lifetime only.
+5. Generate the request and send the email with the original `.brvreq` attachment and its SHA-256 hash to the designated support address.
+6. Follow the short instructions in the verification email and reply from your registered address with the one-time code and required confirmations. The code is valid for 24 hours, with a maximum of five failed attempts.
+7. After verification and eligibility review, open the received `.brvlic` license file or enter the license token and select **Activate License**.
+8. Check the license status.
 
-Licenses for private, non-commercial use are free of charge. Activation and the applicable validity period may still apply.
+**Free lifetime license:** New licenses are issued free of charge exclusively to private individuals for personal, non-commercial use. Business addresses, role-based addresses and domains outside the supported personal email providers are not accepted. Personal aliases at supported providers are permitted. Email verification does not establish private use or identity; unclear requests may be rejected. Previously issued signed licenses retain their agreed validity period. Lifetime does not imply guaranteed future updates or support.
 
 ### 3. Open and inspect a router backup
 
@@ -141,7 +144,7 @@ Router backups, application screens and exported reports can contain private inf
 
 - Keep backups, credentials, licenses and reports in a secure location.
 - Use only routers and configuration files you own or are authorized to manage.
-- Never submit confidential backup files, login credentials or license keys in public GitHub issues.
+- Never submit confidential backup files, login credentials, verification codes, license requests or license keys in public GitHub issues. License requests contain personal and hardware-related information; send them only through the designated support channel.
 - Review every screenshot and PDF before sharing; hidden interface values do not guarantee that exported files are anonymized.
 - Preserve the original backup and use secure passwords.
 
