@@ -8,6 +8,8 @@ Diese Lizenz gilt für die Anwendung einschließlich ausführbarer Dateien, Doku
 ## 2. Nutzungsrecht
 Vorbehaltlich dieser Bedingungen und des jeweiligen Lizenzangebots erhält der berechtigte Endanwender ein beschränktes, nicht ausschließliches, nicht übertragbares Recht, die Software bestimmungsgemäß auf den von der Lizenz erfassten Geräten zu installieren und zu nutzen. Lizenzschlüssel, Aktivierung, Gerätebegrenzungen und Laufzeiten sind einzuhalten, soweit vereinbart. Eigentumsrechte werden nicht übertragen. Alle nicht ausdrücklich gewährten Rechte bleiben vorbehalten.
 
+Die Lizenz wird Privatpersonen zu 100 % kostenlos ausschließlich zur privaten, nicht kommerziellen Nutzung gewährt. Eine gewerbliche, geschäftliche oder berufliche Nutzung ist im Rahmen dieser Lizenz nicht gestattet.
+
 ## 3. Closed Source und Beschränkungen
 Die Software ist proprietär. Eine Quellcode-Lizenz wird nicht erteilt. Ohne vorherige schriftliche Zustimmung des Lizenzgebers oder eine zwingende gesetzliche Erlaubnis ist insbesondere Folgendes unzulässig:
 
@@ -43,5 +45,8 @@ Das öffentliche GitHub-Repository dient der Produktinformation, Dokumentation, 
 
 ## 11. Kontakt
 Lizenzanfragen und Anfragen nach schriftlichen Genehmigungen: https://github.com/JeromeX/BlackIce-Router-Viewer-Editor
+
+## 12. Anwendbares Recht
+Es gilt deutsches Recht. Zwingende Verbraucherschutzvorschriften, die für den Anwender gelten, bleiben unberührt.
 
 [English license](LICENSE)
