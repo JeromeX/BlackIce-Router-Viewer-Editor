@@ -1,0 +1,184 @@
+<div align="center">
+
+# ❄️ BlackIce Router Viewer & Editor
+
+### Anzeigen · Analysieren · Bearbeiten · Exportieren
+
+**Windows-Anwendung zur Verwaltung von FRITZ!Box-Konfigurationen und Sicherungsdateien.**
+
+**Deutsch** · [English 🇬🇧](README.md)
+
+![Version](https://img.shields.io/badge/Version-1.9.3-15803D?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Plattform-Windows-0078D4?style=for-the-badge&logo=windows)
+[![Lizenz](https://img.shields.io/badge/Lizenz-Propriet%C3%A4r-111827?style=for-the-badge)](LICENSE.de.md)
+[![Downloads](https://img.shields.io/badge/Downloads-Releases-16A34A?style=for-the-badge&logo=github)](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor/releases)
+
+[Downloads](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor/releases) · [Funktionen](#funktionen) · [Bedienung](#bedienung) · [Screenshots](#screenshots) · [Support](#support)
+
+</div>
+
+---
+
+## Übersicht
+
+BlackIce Router Viewer & Editor ermöglicht die strukturierte Anzeige und Bearbeitung unterstützter FRITZ!Box-Konfigurationsdaten. Sicherungsdateien lassen sich lokal öffnen, durchsuchen und bearbeiten. Zusätzlich stehen eine direkte Router-Verbindung, ein Änderungsprotokoll und PDF-Berichte zur Verfügung.
+
+> [!IMPORTANT]
+> Die Anwendung ist **proprietär und Closed Source**. Dieses öffentliche Repository dient der Produktdokumentation, offiziellen Downloads (sobald veröffentlicht) und dem Anwendersupport. Der Quellcode wird nicht veröffentlicht.
+
+## Funktionen
+
+| Funktion | Beschreibung |
+|---|---|
+| 📂 Backup-Viewer | Passwortgeschützte FRITZ!Box-.export-Dateien mit dem korrekten Passwort lokal öffnen. |
+| ✏️ Editor | Unterstützte Konfigurationsfelder bearbeiten. |
+| 🔍 Suche | Einstellungen innerhalb eines Bereichs durchsuchen. |
+| 📋 Kopieren | Ausgewählte Konfigurationsinformationen kopieren. |
+| 🌐 Internet | Online-Monitor, Zugangsdaten, Anbieterzugang, Freigaben, VPN und Filter als Navigationsbereiche. |
+| 🔀 Portfreigaben | Vorhandene Regeln, Protokolle und Geräteinformationen einsehen. |
+| 🖥️ Heimnetz | Netzwerkgeräte anzeigen und unterstützte Eigenschaften wie Gerätenamen bearbeiten. |
+| 📶 WLAN | Verfügbare WLAN-Konfiguration einsehen. |
+| ☎️ Telefonie | Verfügbare Telefonie-Einstellungen einsehen. |
+| 🔐 VPN | Verfügbare VPN-Konfigurationsdaten einsehen. |
+| 💾 USB / WebDAV | USB- und WebDAV-Einstellungen einsehen und unterstützte Werte bearbeiten. |
+| ⚙️ System | Systembezogene Konfigurationsbereiche einsehen. |
+| 📝 Änderungsprotokoll | Alte und neue Werte nachvollziehen; geheime Werte werden ausgeblendet. |
+| ✅ Prüfsumme | Prüfsummenstatus anzeigen; Abweichungen werden gemeldet. |
+| 💽 Neues Backup | Geänderte Sicherung separat speichern und Prüfsumme neu berechnen. |
+| 🔌 Live-Verbindung | Autorisierte lokale oder entfernte FRITZ!Box-Verbindung per HTTPS/TR-064. |
+| 🔒 Zertifikatsprüfung | Vertrauenswürdiges Router-Zertifikat oder verifizierter SHA-256-Fingerabdruck. |
+| 📡 Verbindungsstatus | Online-/Offline-Status sowie verfügbare lokale und öffentliche IP-Informationen. |
+| 🔄 Router-Neustart | Verbundenen Router nach Bestätigung neu starten. |
+| 📄 PDF-Berichte | Strukturierte Konfigurationsberichte exportieren. |
+| 👁️ Geheime Werte | Unterstützte vertrauliche Werte ein- und ausblenden. |
+| 🔑 Lizenzmanager | Lizenzstatus prüfen, Lizenz anfordern und Lizenzdatei aktivieren. |
+| 📖 Handbuch | Integrierte Bedienungsanleitung. |
+| 🌍 Sprachen | Deutsch und Englisch. |
+
+Die Verfügbarkeit einzelner Funktionen hängt von Routermodell, FRITZ!OS, Sicherungsformat, Berechtigungen und Programmversion ab. Nicht alle Felder sind bearbeitbar.
+
+## Betriebsmodi
+
+| Viewer | Editor |
+|---|---|
+| Standardmodus, schreibgeschützt | Bearbeitung unterstützter Felder |
+| Einstellungen durchsuchen und ansehen | Änderungen übernehmen und protokollieren |
+| Beim Wechsel aus dem Editor bleiben ungespeicherte Änderungen im Arbeitsspeicher erhalten | Neue Sicherung mit neu berechneter Prüfsumme speichern |
+
+## Bedienung
+
+### 1 · Download
+
+Offizielle Windows-Versionen findest du unter [Releases](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor/releases), sobald diese veröffentlicht sind. Beachte die jeweiligen Versionshinweise.
+
+### 2 · Lizenz aktivieren
+
+1. Anwendung starten und Sprache wählen.
+2. Lizenzmanager öffnen.
+3. Für eine Anfrage die erforderlichen Angaben und eine angebotene Laufzeit auswählen.
+4. Anfragedatei und E-Mail-Entwurf lokal erstellen lassen. Du entscheidest selbst über den Versand.
+5. Erhaltenen Lizenzschlüssel einfügen oder Lizenzdatei öffnen und aktivieren.
+6. Lizenztyp, Gültigkeit und Status kontrollieren.
+
+Signatur, Produkt, Ablaufdatum und Hardwarebindung werden lokal geprüft. Laufzeit, Verfügbarkeit und gegebenenfalls Preis richten sich nach dem jeweiligen Lizenzangebot.
+
+### 3 · Backup öffnen
+
+1. Eine Sicherung mit der FRITZ!Box erstellen.
+2. **Backup öffnen** wählen und die .export-Datei auswählen.
+3. Das korrekte Sicherungspasswort eingeben.
+4. Navigationsbereiche und Suche verwenden; den Prüfsummenstatus beachten.
+
+### 4 · Konfiguration bearbeiten
+
+1. Originaldatei unverändert sichern.
+2. In den Editor-Modus wechseln.
+3. Unterstütztes Feld auswählen und bearbeiten (Schaltfläche oder Doppelklick).
+4. Änderungen übernehmen und im Änderungsprotokoll prüfen.
+5. **Neues Backup speichern** wählen und einen neuen Dateinamen vergeben.
+6. Gespeicherte Datei erneut öffnen und Änderungen kontrollieren.
+
+> [!WARNING]
+> Fehlerhafte Router-Einstellungen können Verbindungsausfälle oder Sicherheitsprobleme verursachen. Das Original bleibt beim separaten Speichern unverändert. Eine erfolgreiche Speicherung garantiert nicht, dass die Datei von jedem Router oder jeder Firmware akzeptiert wird.
+
+### 5 · Router direkt verbinden
+
+1. TR-064 beziehungsweise Anwendungszugriff am eigenen oder ausdrücklich autorisierten Router aktivieren.
+2. Router-Verbindung öffnen und Hostname, IPv4- oder IPv6-Adresse sowie autorisierte Zugangsdaten eingeben.
+3. Bei Bedarf Zertifikatsnamen angeben. Bei selbstsignierten Zertifikaten den SHA-256-Fingerabdruck unabhängig überprüfen.
+4. Daten abrufen und ansehen. Live-Daten sind schreibgeschützt; für eine Aktualisierung erneut verbinden. Die WAN-IP wird vom Router gemeldet.
+5. Nach Gebrauch Verbindung trennen.
+
+### 6 · Router neu starten
+
+Nach erfolgreicher Anmeldung die Neustartfunktion wählen und bestätigen. Internet- und Telefondienste können vorübergehend ausfallen.
+
+### 7 · PDF-Bericht
+
+Eine unterstützte Konfiguration öffnen und den PDF-Bericht exportieren. Vor dem Teilen alle enthaltenen Informationen auf Vertraulichkeit prüfen.
+
+## Datenschutz und Sicherheit
+
+- Sicherungen werden lokal verarbeitet.
+- Zugangsdaten, IP-Adressen, Geräteinformationen, Lizenzdaten und Berichte vertraulich behandeln.
+- Nur eigene oder ausdrücklich autorisierte Geräte verwalten.
+- Keine Passwörter, Lizenzschlüssel oder unbereinigten Sicherungen in öffentlichen Issues veröffentlichen.
+- Das Ausblenden geheimer Werte in der Oberfläche garantiert keine Anonymisierung exportierter Dateien.
+- Original-Backups sicher aufbewahren.
+
+## Kompatibilität
+
+| Bereich | Angaben |
+|---|---|
+| Betriebssystem | Windows-Desktop |
+| Router | FRITZ!Box |
+| Dateien | Unterstützte .export-Sicherungen |
+| Live-Zugriff | HTTPS/TR-064 mit geeigneten Berechtigungen |
+| Oberfläche | Deutsch / Englisch |
+| Lizenz | Gültige Lizenz gemäß Lizenzangebot |
+
+Genaue Systemanforderungen und Einschränkungen werden in den jeweiligen Release-Hinweisen beschrieben.
+
+## Screenshots
+
+Die Bilder zeigen Version 1.9.3. Die Galerie wird sichtbar, sobald der Ordner `screenshots/` hochgeladen wurde.
+
+| Hauptfenster | Internet-Navigation |
+|---|---|
+| ![Main window](screenshots/main-window.png) | ![Internet settings](screenshots/internet-settings.png) |
+
+| Handbuch | Lizenzverwaltung |
+|---|---|
+| ![User manual](screenshots/user-manual.png) | ![License manager](screenshots/license-manager.png) |
+
+| Router-Verbindung | Über die Anwendung |
+|---|---|
+| ![Router connection](screenshots/router-connection.png) | ![About](screenshots/about.png) |
+
+## Support
+
+[Fehler melden](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor/issues) · [Releases](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor/releases)
+
+Bei Fehlern bitte Programmversion, Windows-Version, Routermodell, FRITZ!OS-Version, reproduzierbare Schritte und bereinigte Fehlermeldungen angeben. Feedback und Funktionswünsche sind willkommen; Quellcode-Beiträge werden nicht angenommen.
+
+## Lizenz
+
+**Proprietäre Software – Alle Rechte vorbehalten.**
+
+[Deutsche Lizenz](LICENSE.de.md) · [English license](LICENSE)
+
+Die öffentliche Sichtbarkeit dieses Repositorys bedeutet keine Freigabe des Quellcodes und gewährt kein allgemeines Recht zur Weiterverbreitung.
+
+## Hinweis
+
+BlackIce Router Viewer & Editor ist eine unabhängige Drittanbieter-Anwendung und kein offizielles Produkt des FRITZ!Box-Herstellers. FRITZ!Box, FRITZ!OS und weitere Marken gehören ihren jeweiligen Rechteinhabern.
+
+---
+
+<div align="center">
+
+**BlackIce Router Viewer & Editor** · [JeromeX](https://github.com/JeromeX)
+
+© 2026 JeromeX. Alle Rechte vorbehalten.
+
+</div>
