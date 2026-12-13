@@ -1,6 +1,6 @@
 # BlackIce Router Viewer & Editor – Proprietäre Softwarelizenz
 
-Copyright © 2026 JeromeX. Alle Rechte vorbehalten.
+Copyright © 2026 Malte Speck. Alle Rechte vorbehalten.
 
 ## 1. Geltungsbereich
 Diese Lizenz gilt für die Anwendung einschließlich ausführbarer Dateien, Dokumentation und zugehöriger Materialien des Rechteinhabers („Lizenzgeber“). Drittanbieter-Komponenten unterliegen ihren eigenen Lizenzbedingungen.
