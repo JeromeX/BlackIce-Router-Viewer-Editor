@@ -174,6 +174,9 @@ Bei Fehlern bitte Programmversion, Windows-Version, Routermodell, FRITZ!OS-Versi
 
 Die öffentliche Sichtbarkeit dieses Repositorys bedeutet keine Freigabe des Quellcodes und gewährt kein allgemeines Recht zur Weiterverbreitung.
 
+> [!CAUTION]
+> **Nutzung auf eigene Verantwortung.** Anwender sind für ihre Konfigurationsänderungen, deren Folgen und den sicheren Betrieb ihres Routers selbst verantwortlich. Nimm nur Änderungen vor, deren Auswirkungen du verstehst. Bewahre ein unverändertes Backup auf und prüfe alle Einstellungen vor der Übernahme oder Wiederherstellung. Fehlerhafte Einstellungen können Verbindungsausfälle, Datenverlust oder Sicherheitslücken verursachen. Malte Speck übernimmt keine Haftung, soweit ein Haftungsausschluss gesetzlich zulässig ist. Zwingende gesetzliche Rechte und Haftungstatbestände bleiben unberührt.
+
 ## Hinweis
 
 BlackIce Router Viewer & Editor ist eine unabhängige Drittanbieter-Anwendung und kein offizielles Produkt des FRITZ!Box-Herstellers. FRITZ!Box, FRITZ!OS und weitere Marken gehören ihren jeweiligen Rechteinhabern.
