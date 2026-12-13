@@ -10,6 +10,8 @@ Vorbehaltlich dieser Bedingungen und des jeweiligen Lizenzangebots erhält der b
 
 Die Lizenz wird Privatpersonen zu 100 % kostenlos ausschließlich zur privaten, nicht kommerziellen Nutzung gewährt. Eine gewerbliche, geschäftliche oder berufliche Nutzung ist im Rahmen dieser Lizenz nicht gestattet.
 
+Neue Lizenzen werden ausschließlich unbefristet (Lifetime) für die bezeichnete Person und die gebundene Hardware erteilt. Eine Lizenz muss vor der Nutzung beantragt und erteilt werden. Die Anfrage erfordert vollständigen Vor- und Nachnamen, eine zugelassene persönliche E-Mail-Adresse und die Bestätigung ausschließlich privater, nicht kommerzieller Nutzung. Vor der Erteilung erfolgen E-Mail-Verifizierung und eine manuelle Prüfung der Berechtigung. Persönliche Alias-Adressen zugelassener Anbieter sind erlaubt. Bereits ausgestellte signierte Lizenzen behalten ihre vereinbarte Laufzeit.
+
 ## 3. Closed Source und Beschränkungen
 Die Software ist proprietär. Eine Quellcode-Lizenz wird nicht erteilt. Ohne vorherige schriftliche Zustimmung des Lizenzgebers oder eine zwingende gesetzliche Erlaubnis ist insbesondere Folgendes unzulässig:
 
@@ -37,7 +39,7 @@ Soweit gesetzlich zulässig, wird die Software im vorhandenen Zustand und nach V
 Soweit gesetzlich zulässig, haftet der Lizenzgeber nicht für mittelbare Schäden und Folgeschäden aus der Nutzung, einschließlich Datenverlust oder Unterbrechung von Netzwerkdiensten. Die Haftung für Vorsatz, grobe Fahrlässigkeit, Verletzung von Leben, Körper oder Gesundheit sowie sonstige gesetzlich nicht ausschließbare Haftung bleibt unberührt. Zwingende gesetzliche Rechte bleiben unberührt.
 
 ## 8. Laufzeit und Beendigung
-Die Lizenz gilt für die vereinbarte Laufzeit. Bei wesentlicher Vertragsverletzung kann sie unter Beachtung der gesetzlichen Anforderungen, einschließlich gegebenenfalls erforderlicher Abmahnung und Abhilfefrist, beendet werden. Nach Ablauf oder wirksamer Beendigung ist die Nutzung einzustellen; unberechtigte Kopien sind zu entfernen. Bestimmungen, die ihrem Zweck nach fortgelten sollen, bleiben wirksam.
+Neue Lifetime-Lizenzen haben vorbehaltlich dieser Bedingungen kein festes Ablaufdatum. Bereits erteilte Lizenzen gelten für die vereinbarte Laufzeit. Lifetime beinhaltet keine Garantie künftiger Updates oder Supportleistungen. Bei wesentlicher Vertragsverletzung kann sie unter Beachtung der gesetzlichen Anforderungen, einschließlich gegebenenfalls erforderlicher Abmahnung und Abhilfefrist, beendet werden. Nach Ablauf oder wirksamer Beendigung ist die Nutzung einzustellen; unberechtigte Kopien sind zu entfernen. Bestimmungen, die ihrem Zweck nach fortgelten sollen, bleiben wirksam.
 
 ## 9. Drittanbieter und Marken
 Drittanbieter-Komponenten unterliegen ihren jeweiligen Lizenzbedingungen, die für diese Komponenten erforderlichenfalls Vorrang haben. Marken und Produktnamen gehören ihren Rechteinhabern. Die Anwendung ist unabhängig und nicht mit dem FRITZ!Box-Hersteller verbunden oder von ihm unterstützt.
