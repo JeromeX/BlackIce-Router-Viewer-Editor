@@ -201,8 +201,8 @@ BlackIce Router Viewer & Editor is an independent third-party application. It is
 
 **BlackIce Router Viewer & Editor**
 
-Developed by [JeromeX](https://github.com/JeromeX)
+Developed by [Malte Speck](https://github.com/JeromeX)
 
-© 2026 JeromeX. All rights reserved.
+© 2026 Malte Speck. All rights reserved.
 
 </div>
