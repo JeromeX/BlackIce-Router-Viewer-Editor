@@ -56,7 +56,7 @@ BlackIce Router Viewer & Editor ermöglicht die strukturierte Anzeige und Bearbe
 | 🔄 Router-Neustart | Verbundenen Router nach Bestätigung neu starten. |
 | 📄 PDF-Berichte | Strukturierte Konfigurationsberichte exportieren. |
 | 👁️ Geheime Werte | Unterstützte vertrauliche Werte ein- und ausblenden. |
-| 🔑 Lizenzmanager | Lizenzstatus prüfen, Lizenz anfordern und Lizenzdatei aktivieren. |
+| 🔑 Lizenzmanager | Kostenlose Lifetime-Lizenz für Privatnutzung anfordern, E-Mail bestätigen und signierte Lizenz lokal aktivieren. |
 | 📖 Handbuch | Integrierte Bedienungsanleitung. |
 | 🌍 Sprachen | Deutsch und Englisch. |
 
@@ -80,12 +80,15 @@ Offizielle Windows-Versionen findest du unter [Releases](https://github.com/Jero
 
 1. Anwendung starten und Sprache wählen.
 2. Lizenzmanager öffnen.
-3. Für eine Anfrage die erforderlichen Angaben und eine angebotene Laufzeit auswählen.
-4. Anfragedatei und E-Mail-Entwurf lokal erstellen lassen. Du entscheidest selbst über den Versand.
-5. Erhaltenen Lizenzschlüssel einfügen oder Lizenzdatei öffnen und aktivieren.
-6. Lizenztyp, Gültigkeit und Status kontrollieren.
+3. Vollständigen Vor- und Nachnamen sowie eine zugelassene persönliche E-Mail-Adresse eingeben. Ausschließlich private, nicht kommerzielle Nutzung bestätigen. Neue Lizenzen werden nur als Lifetime-Lizenz ausgestellt.
+4. Lokale Anfragedatei `.brvreq` und E-Mail-Entwurf erstellen. Die Nachricht mit Originalanhang und SHA-256-Prüfsumme an die vorgesehene Supportadresse senden.
+5. Der kurzen Anleitung in der Bestätigungsmail folgen. Von der registrierten Adresse mit dem einmaligen Code und den geforderten Bestätigungen antworten. Der Code ist 24 Stunden gültig; maximal fünf Fehlversuche sind zulässig.
+6. Nach Verifizierung und manueller Prüfung die erhaltene `.brvlic`-Datei öffnen oder den Lizenzschlüssel eingeben und aktivieren.
+7. Lizenzstatus kontrollieren.
 
-Signatur, Produkt, Ablaufdatum und Hardwarebindung werden lokal geprüft. Die Lizenz für private, nicht kommerzielle Nutzung ist kostenlos. Aktivierung und die jeweils vereinbarte Laufzeit können weiterhin erforderlich sein.
+**Kostenlose Lifetime-Lizenz:** Neue Lizenzen werden ausschließlich Privatpersonen zur privaten, nicht kommerziellen Nutzung gewährt. Firmen-, Funktionsadressen und Domains außerhalb zugelassener privater Anbieter werden abgelehnt. Persönliche Alias-Adressen zugelassener Anbieter sind erlaubt. Eine E-Mail-Bestätigung beweist weder Identität noch Privatnutzung; unklare Anfragen können abgelehnt werden. Bereits ausgestellte signierte Lizenzen behalten ihre vereinbarte Laufzeit. Lifetime beinhaltet keine Garantie künftiger Updates oder Supportleistungen.
+
+Signatur, Produkt, Gültigkeit und Hardwarebindung werden lokal geprüft. Eine Online-Aktivierung ist nicht erforderlich. Lizenzanfrage und Kundenmails stehen in Deutsch und Englisch zur Verfügung.
 
 ### 3 · Backup öffnen
 
@@ -127,7 +130,7 @@ Eine unterstützte Konfiguration öffnen und den PDF-Bericht exportieren. Vor de
 - Sicherungen werden lokal verarbeitet.
 - Zugangsdaten, IP-Adressen, Geräteinformationen, Lizenzdaten und Berichte vertraulich behandeln.
 - Nur eigene oder ausdrücklich autorisierte Geräte verwalten.
-- Keine Passwörter, Lizenzschlüssel oder unbereinigten Sicherungen in öffentlichen Issues veröffentlichen.
+- Keine Passwörter, Bestätigungscodes, Lizenzanfragen, Lizenzschlüssel oder unbereinigten Sicherungen in öffentlichen Issues veröffentlichen. Lizenzanfragen enthalten personenbezogene und hardwarebezogene Angaben; ausschließlich den vorgesehenen Supportkanal nutzen.
 - Das Ausblenden geheimer Werte in der Oberfläche garantiert keine Anonymisierung exportierter Dateien.
 - Original-Backups sicher aufbewahren.
 
