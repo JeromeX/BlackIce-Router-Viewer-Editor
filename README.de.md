@@ -141,19 +141,19 @@ Genaue Systemanforderungen und Einschränkungen werden in den jeweiligen Release
 
 ## Screenshots
 
-Die Bilder zeigen Version 1.9.3. Die Galerie wird sichtbar, sobald der Ordner `screenshots/` hochgeladen wurde.
+Die Bilder zeigen Version 1.9.3.
 
 | Hauptfenster | Internet-Navigation |
 |---|---|
-| ![Main window](screenshots/main-window.png) | ![Internet settings](screenshots/internet-settings.png) |
+| ![Main window](screenshots/2026-12-13%2013_28_52-BlackIce%20Router%20Viewer%20_%201.9.3.png) | ![Internet settings](screenshots/2026-12-13%2013_29_03-BlackIce%20Router%20Viewer%20_%201.9.3.png) |
 
 | Handbuch | Lizenzverwaltung |
 |---|---|
-| ![User manual](screenshots/user-manual.png) | ![License manager](screenshots/license-manager.png) |
+| ![User manual](screenshots/2026-12-13%2013_29_14-User%20manual.png) | ![License manager](screenshots/2026-12-13%2013_29_37-License%20manager.png) |
 
 | Router-Verbindung | Über die Anwendung |
 |---|---|
-| ![Router connection](screenshots/router-connection.png) | ![About](screenshots/about.png) |
+| ![Router connection](screenshots/2026-12-13%2013_29_53-Connect%20to%20FRITZ%21Box.png) | ![About](screenshots/2026-12-13%2013_29_45-About%20me.png) |
 
 ## Support
 
