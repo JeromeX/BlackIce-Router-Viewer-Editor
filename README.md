@@ -7,6 +7,8 @@
 **English** · [Deutsch 🇩🇪](README.de.md)
 
 ![Version](https://img.shields.io/badge/Version-1.9.3-15803D?style=for-the-badge)
+![Free for private use](https://img.shields.io/badge/Private%20Use-100%25%20Free-16A34A?style=for-the-badge)
+![Non-commercial](https://img.shields.io/badge/Commercial%20Use-Not%20Permitted-B91C1C?style=for-the-badge)
 
 **A Windows desktop application for managing FRITZ!Box router configurations and backups.**
 
@@ -21,11 +23,14 @@
 
 ---
 
+> [!IMPORTANT]
+> **100% free for private individuals for personal, non-commercial use.** Commercial, business and professional use is not permitted under this license. The software remains proprietary and closed source. German law applies, without prejudice to mandatory consumer protection provisions. See the [license terms](LICENSE).
+
 ## Overview
 
 BlackIce Router Viewer & Editor provides a graphical environment for inspecting FRITZ!Box configuration backups, reviewing network settings and modifying supported configuration entries. It also offers a direct router connection and PDF reporting.
 
-Designed for router owners, IT administrators and technically interested end users, the application makes complex configuration data easier to navigate without manually searching through raw backup files.
+Designed for private router owners and technically interested home users, the application makes complex configuration data easier to navigate without manually searching through raw backup files.
 
 > [!IMPORTANT]
 > This is a **closed-source, proprietary application**. This public repository is intended for product documentation, official downloads (when published), announcements and user support. Source code is not provided.
@@ -96,7 +101,7 @@ No source code, SDK or development tools are required for end users.
 6. Once you receive your license file, open it in the license manager and select **Activate License**.
 7. Review the license status and validity period.
 
-License availability, duration and any applicable pricing are determined by the license offer.
+Licenses for private, non-commercial use are free of charge. Activation and the applicable validity period may still apply.
 
 ### 3. Open and inspect a router backup
 
@@ -185,7 +190,7 @@ Feature requests and feedback are welcome. This repository does not accept sourc
 
 ## License
 
-**Proprietary software — All rights reserved.**
+**Proprietary software — All rights reserved. 100% free for private, non-commercial use only.**
 
 [German license / Deutsche Lizenz](LICENSE.de.md)
 
