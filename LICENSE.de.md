@@ -25,6 +25,8 @@ Zwingende gesetzliche Rechte, insbesondere zur Interoperabilität und Sicherung,
 ## 4. Berechtigte Nutzung und Anwenderdaten
 Die Software darf nur rechtmäßig und für Geräte, Konten und Konfigurationen genutzt werden, für die eine entsprechende Berechtigung vorliegt. Anwender behalten ihre bestehenden Rechte an eigenen Konfigurationsdateien und Berichten. Sie sind für den Schutz vertraulicher Daten und angemessene Sicherungen verantwortlich. Der Lizenzgeber beansprucht nicht allein aufgrund der Verarbeitung Eigentumsrechte an Anwenderkonfigurationen.
 
+Anwender sind für ihre Konfigurationsentscheidungen, deren Folgen und den sicheren Betrieb des Routers selbst verantwortlich. Sie sollten nur Änderungen vornehmen, deren Auswirkungen sie verstehen, ein unverändertes Backup aufbewahren und Einstellungen vor der Übernahme oder Wiederherstellung prüfen. Die Nutzung erfolgt auf eigene Verantwortung, vorbehaltlich zwingender gesetzlicher Rechte und der Haftungsbestimmungen in Abschnitt 6 und 7.
+
 ## 5. Updates und Support
 Updates, Kompatibilität mit zukünftiger Firmware und Support werden nicht zugesichert, soweit nicht ausdrücklich vereinbart oder gesetzlich vorgeschrieben. Zwingende gesetzliche Rechte und Aktualisierungspflichten bleiben unberührt.
 
