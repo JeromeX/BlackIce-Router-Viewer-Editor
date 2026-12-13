@@ -9,6 +9,8 @@
 **Deutsch** · [English 🇬🇧](README.md)
 
 ![Version](https://img.shields.io/badge/Version-1.9.3-15803D?style=for-the-badge)
+![Privat kostenlos](https://img.shields.io/badge/Privatnutzung-100%25%20kostenlos-16A34A?style=for-the-badge)
+![Nicht kommerziell](https://img.shields.io/badge/Kommerzielle%20Nutzung-Nicht%20erlaubt-B91C1C?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Plattform-Windows-0078D4?style=for-the-badge&logo=windows)
 [![Lizenz](https://img.shields.io/badge/Lizenz-Propriet%C3%A4r-111827?style=for-the-badge)](LICENSE.de.md)
 [![Downloads](https://img.shields.io/badge/Downloads-Releases-16A34A?style=for-the-badge&logo=github)](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor/releases)
@@ -18,6 +20,9 @@
 </div>
 
 ---
+
+> [!IMPORTANT]
+> **100 % kostenlos für Privatpersonen zur privaten, nicht kommerziellen Nutzung.** Eine gewerbliche, geschäftliche oder berufliche Nutzung ist im Rahmen dieser Lizenz nicht gestattet. Die Software bleibt proprietär und Closed Source. Es gilt deutsches Recht; zwingende Verbraucherschutzvorschriften bleiben unberührt. Siehe [Lizenzbedingungen](LICENSE.de.md).
 
 ## Übersicht
 
@@ -80,7 +85,7 @@ Offizielle Windows-Versionen findest du unter [Releases](https://github.com/Jero
 5. Erhaltenen Lizenzschlüssel einfügen oder Lizenzdatei öffnen und aktivieren.
 6. Lizenztyp, Gültigkeit und Status kontrollieren.
 
-Signatur, Produkt, Ablaufdatum und Hardwarebindung werden lokal geprüft. Laufzeit, Verfügbarkeit und gegebenenfalls Preis richten sich nach dem jeweiligen Lizenzangebot.
+Signatur, Produkt, Ablaufdatum und Hardwarebindung werden lokal geprüft. Die Lizenz für private, nicht kommerzielle Nutzung ist kostenlos. Aktivierung und die jeweils vereinbarte Laufzeit können weiterhin erforderlich sein.
 
 ### 3 · Backup öffnen
 
@@ -163,7 +168,7 @@ Bei Fehlern bitte Programmversion, Windows-Version, Routermodell, FRITZ!OS-Versi
 
 ## Lizenz
 
-**Proprietäre Software – Alle Rechte vorbehalten.**
+**Proprietäre Software – Alle Rechte vorbehalten. 100 % kostenlos ausschließlich für private, nicht kommerzielle Nutzung.**
 
 [Deutsche Lizenz](LICENSE.de.md) · [English license](LICENSE)
 
