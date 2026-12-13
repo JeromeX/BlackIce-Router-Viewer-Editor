@@ -4,6 +4,10 @@
 
 ### View · Analyze · Edit · Export
 
+**English** · [Deutsch 🇩🇪](README.de.md)
+
+![Version](https://img.shields.io/badge/Version-1.9.3-15803D?style=for-the-badge)
+
 **A Windows desktop application for managing FRITZ!Box router configurations and backups.**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows)](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor)
@@ -49,7 +53,22 @@ Designed for router owners, IT administrators and technically interested end use
 | 🔑 **License manager** | Generate license requests, load license files and activate an issued license. |
 | 🌍 **Bilingual interface** | Choose English or German. |
 
+| 🔄 **Router restart** | Restart an authorized connected router after confirmation. |
+| 🔒 **HTTPS / TR-064** | Local or remote connections using an authorized account, a trusted router certificate or a verified SHA-256 fingerprint. |
+| 📋 **Copy settings** | Copy selected configuration information using the interface. |
+| 📖 **Integrated manual** | Access the built-in user guide directly from the navigation. |
+| 📡 **Connection status** | Display online/offline status and available local and public IP information. |
+
 Feature availability depends on the router model, FRITZ!OS version, backup format, granted permissions and application version. Not every configuration value is editable.
+
+## Additional behavior confirmed in version 1.9.3
+
+- Password-protected .export files are processed locally; checksum mismatches are indicated.
+- Viewer is read-only by default; double-click or use Edit in Editor mode for supported fields. Switching back to Viewer preserves unsaved edits in memory.
+- Saving a new backup recalculates its checksum and leaves the original unchanged. Secrets are hidden in the change log.
+- TR-064/application access must be enabled for live access. Live data is read-only; reconnect to refresh it. Verify the SHA-256 fingerprint independently when using a self-signed certificate. The WAN IP is reported by the router.
+- Router restart requires confirmation; Internet and telephone services may temporarily become unavailable.
+- License requests generate a local request file and email draft; the user decides whether to send it. Signature, product, expiration and hardware binding are checked locally on activation.
 
 ## Operating modes
 
@@ -138,6 +157,23 @@ Router backups, application screens and exported reports can contain private inf
 
 Consult the release notes for exact system requirements, supported versions and known limitations.
 
+
+## Screenshots
+
+Images show version 1.9.3. The gallery becomes available once the `screenshots/` folder has been uploaded.
+
+| Main window | Internet navigation |
+|---|---|
+| ![Main window](screenshots/main-window.png) | ![Internet settings](screenshots/internet-settings.png) |
+
+| User manual | License manager |
+|---|---|
+| ![User manual](screenshots/user-manual.png) | ![License manager](screenshots/license-manager.png) |
+
+| Router connection | About the application |
+|---|---|
+| ![Router connection](screenshots/router-connection.png) | ![About](screenshots/about.png) |
+
 ## Support
 
 [![Issues](https://img.shields.io/badge/Report%20an%20Issue-GitHub-181717?style=flat-square&logo=github)](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor/issues)
@@ -150,6 +186,8 @@ Feature requests and feedback are welcome. This repository does not accept sourc
 ## License
 
 **Proprietary software — All rights reserved.**
+
+[German license / Deutsche Lizenz](LICENSE.de.md)
 
 Use of the application is governed by the [LICENSE](LICENSE) and applicable license terms supplied with the software. Public access to this repository does not grant access to the application source code or permission to redistribute the software.
 
