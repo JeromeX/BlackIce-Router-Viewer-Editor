@@ -177,8 +177,8 @@ BlackIce Router Viewer & Editor ist eine unabhängige Drittanbieter-Anwendung un
 
 <div align="center">
 
-**BlackIce Router Viewer & Editor** · [JeromeX](https://github.com/JeromeX)
+**BlackIce Router Viewer & Editor** · [Malte Speck](https://github.com/JeromeX)
 
-© 2026 JeromeX. Alle Rechte vorbehalten.
+© 2026 Malte Speck. Alle Rechte vorbehalten.
 
 </div>
