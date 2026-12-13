@@ -18,6 +18,10 @@ If a license key, activation, device limit or validity period applies,
 the user must comply with those conditions. No ownership rights are
 transferred. All rights not expressly granted are reserved.
 
+The license is granted free of charge (100% free) to private individuals
+solely for personal, non-commercial purposes. Commercial, business and
+professional use is not permitted under this license.
+
 3. Closed source and restrictions
 The Software is proprietary and closed source. No source-code license
 is granted. Except with prior written permission from the Licensor or
@@ -92,5 +96,9 @@ GitHub platform terms and mandatory legal rights remain unaffected.
 For license inquiries or written permissions, contact the Licensor
 through the official project channels:
 https://github.com/JeromeX/BlackIce-Router-Viewer-Editor
+
+12. Governing law
+This license is governed by German law, without prejudice to mandatory
+consumer protection provisions applicable to the user.
 
 END OF LICENSE
