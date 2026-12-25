@@ -1,122 +1,36 @@
-BLACKICE ROUTER VIEWER & EDITOR
-PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+BlackIce-Router-Viewer-Editor
+Proprietary Freeware License – Private Use Only
 
-Copyright (c) 2026 Malte Speck. All rights reserved.
+Copyright (c) 2026 Malte Speck (JeromeX).
+All rights reserved.
 
-1. Scope
-This license applies to BlackIce Router Viewer & Editor (the "Software"),
-including its executable files, accompanying documentation and related
-materials supplied by the copyright holder ("Licensor"), except for
-third-party components governed by their own applicable licenses.
+1. Private Use
+Permission is granted to install and use the software
+free of charge for personal, non-commercial purposes only.
 
-2. License grant
-Subject to these terms and any applicable license offer supplied with
-the Software, the Licensor grants the authorized end user a limited,
-non-exclusive, non-transferable license to install and use the Software
-for its intended purpose on devices covered by the applicable license.
-If a license key, activation, device limit or validity period applies,
-the user must comply with those conditions. No ownership rights are
-transferred. All rights not expressly granted are reserved.
+2. Commercial Use
+Commercial, professional, business and organizational
+use is prohibited without prior written permission.
 
-The license is granted free of charge (100% free) to private individuals
-solely for personal, non-commercial purposes. Commercial, business and
-professional use is not permitted under this license.
+3. Closed Source
+The proprietary software is closed-source.
+No right to access the proprietary source code is granted.
+The software is not licensed as open-source software.
 
-New licenses are issued exclusively as lifetime licenses for the named
-individual and the bound hardware. A license must be requested and
-issued before use. The request requires the applicant's full first and
-last names, an eligible personal email address and confirmation of
-exclusively private, non-commercial use. Email verification and a manual
-eligibility review precede issuance. Personal aliases at supported
-providers are permitted. Previously issued signed licenses retain their
-agreed validity period.
+4. Restrictions
+Modification, redistribution, resale, sublicensing and
+reverse engineering of proprietary components are prohibited
+except where expressly permitted by applicable law.
 
-3. Closed source and restrictions
-The Software is proprietary and closed source. No source-code license
-is granted. Except with prior written permission from the Licensor or
-as expressly permitted by applicable mandatory law, the user may not:
+5. Third-Party Components
+Third-party components remain subject to their respective
+licenses. Previously validly granted rights remain unaffected.
 
-- Copy the Software other than as necessary for authorized installation,
-  use and legally permitted backup purposes;
-- Redistribute, resell, sublicense, rent or otherwise make the Software
-  or license credentials available to third parties;
-- Modify, adapt, translate or create derivative works of the Software;
-- Reverse engineer, decompile or disassemble the Software;
-- Circumvent license enforcement or technical access restrictions;
-- Remove or alter copyright, trademark or proprietary notices.
+6. Warranty and Liability
+The software is provided AS IS, without warranty,
+to the extent permitted by applicable law.
+Mandatory statutory rights remain unaffected.
 
-Nothing in this license limits rights that cannot lawfully be restricted,
-including applicable statutory interoperability and backup rights.
-
-4. Authorized use and user data
-The Software must be used only for lawful purposes and with router
-configurations, devices and accounts that the user is authorized to
-access. The user retains any rights they have in their own configuration
-files and exported reports. The user is responsible for protecting
-credentials and personal data and maintaining appropriate backups.
-The Licensor does not claim ownership of the user's router configuration
-merely because it is processed using the Software.
-
-The user is responsible for configuration choices, their consequences
-and secure router operation. The user should only make changes whose
-implications they understand, retain an untouched backup and verify
-settings before applying or restoring them. Use is at the user's own
-risk, subject to the mandatory legal rights and liability provisions
-set out in sections 6 and 7.
-
-5. Updates and support
-Updates, compatibility with future router firmware and support are not
-guaranteed unless expressly agreed or required by applicable law.
-Mandatory statutory rights, including any applicable update obligations,
-remain unaffected.
-
-6. Warranty
-To the extent permitted by applicable law, the Software is provided
-"AS IS" and "AS AVAILABLE", without additional warranties, including
-implied warranties of merchantability, fitness for a particular purpose
-and non-infringement. This does not exclude or restrict any mandatory
-consumer rights, statutory conformity requirements or express
-contractual warranties.
-
-7. Liability
-To the extent permitted by applicable law, the Licensor is not liable
-for indirect or consequential losses resulting from use of the Software,
-including loss of data or interruption of network services. No provision
-excludes or limits liability for intentional misconduct, gross negligence,
-death or personal injury, or any other liability that cannot lawfully
-be excluded or limited. Mandatory statutory rights remain unaffected.
-
-8. Term and termination
-New lifetime licenses have no fixed expiry date, subject to these terms.
-Previously issued licenses remain valid for the period agreed with the
-Licensor. Lifetime does not guarantee future updates or support.
-Subject to applicable law, the Licensor may terminate the license for a
-material breach after any notice and opportunity to remedy required by
-law. Upon expiry or lawful termination, the user must cease using the
-Software and remove unauthorized copies. Rights and obligations intended
-to survive termination remain effective.
-
-9. Third-party components and trademarks
-Third-party components remain subject to their own applicable license
-terms, which take precedence for those components where required.
-Third-party product names and trademarks belong to their respective
-owners. The Software is an independent product and is not endorsed by
-or affiliated with the FRITZ!Box manufacturer.
-
-10. Public repository
-The public GitHub repository is provided for product information,
-documentation, distribution of authorized releases and support.
-Its public visibility does not make the Software open source and does
-not grant a general right to copy, modify or redistribute it.
-GitHub platform terms and mandatory legal rights remain unaffected.
-
-11. Contact
-For license inquiries or written permissions, contact the Licensor
-through the official project channels:
-https://github.com/JeromeX/BlackIce-Router-Viewer-Editor
-
-12. Governing law
-This license is governed by German law, without prejudice to mandatory
-consumer protection provisions applicable to the user.
-
-END OF LICENSE
+7. Contact
+https://github.com/JeromeX
+https://meerheimatliebe.de
